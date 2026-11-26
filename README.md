@@ -1,6 +1,6 @@
 # Darkwood Secrets | Game Monetization Analysis in PostgreSQL
 
-**Sofiia Kogan** · [Yandex Practicum](https://practicum.yandex.com/courses/data-analyst/) portfolio case study
+**Sofiia Kogan** 
 
 Which character-race segments are more likely to buy in-game currency with real money, and what do players buy with that currency? This project compares currency payer rates, in-game purchase activity and item popularity.
 
